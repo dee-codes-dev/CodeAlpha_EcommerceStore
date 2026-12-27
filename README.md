@@ -8,12 +8,9 @@ A simple e-commerce web app built with Django as part of my CodeAlpha Full Stack
 - Product detail page
 - Admin panel to add and manage products
 - Database models for products, orders and order items
-
-## In progress
-
-- User registration and login
-- Shopping cart
-- Checkout and order saving
+- User Registration, login and logout
+- Shopping cart (add and remove items)
+- Checkout and Order saving
 
 ## Tech Stack
 
