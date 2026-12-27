@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head><title>Checkout</title></head>
+<body>
+  <h1>Checkout</h1>
+  <ul>
+    {% for item in items %}
+      <li>{{ item.product.name }} x {{ item.quantity }} = ₹{{ item.subtotal }}</li>
+    {% endfor %}
+  </ul>
+  <h3>Total: ₹{{ total }}</h3>
+  <form method="post">
+    {% csrf_token %}
+    <button type="submit">Place Order</button>
+  </form>
+  <p><a href="{% url 'cart' %}">Back to cart</a></p>
+</body>
+</html>
